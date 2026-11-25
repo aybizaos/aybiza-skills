@@ -1,0 +1,15 @@
+{
+  "name": "aybiza",
+  "owner": {
+    "name": "AYBIZA",
+    "url": "https://aybiza.com"
+  },
+  "description": "The AYBIZA plugin: the aybiza skill and the AYBIZA MCP server.",
+  "plugins": [
+    {
+      "name": "aybiza",
+      "source": "./",
+      "description": "Work in your AYBIZA workspace from Claude: contacts and companies, deals, tasks, calls, agents and knowledge, within the permissions you allow."
+    }
+  ]
+}

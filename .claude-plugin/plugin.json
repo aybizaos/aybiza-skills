@@ -1,0 +1,18 @@
+{
+  "name": "aybiza",
+  "displayName": "AYBIZA",
+  "version": "1.0.0",
+  "description": "Work in your AYBIZA workspace from Claude: contacts and companies, deals, tasks, calls, agents and knowledge, within the permissions you allow.",
+  "author": {
+    "name": "AYBIZA",
+    "url": "https://aybiza.com"
+  },
+  "homepage": "https://aybiza.com",
+  "repository": "https://github.com/aybizaos/aybiza-skills",
+  "license": "MIT",
+  "keywords": ["aybiza", "crm", "calls", "support", "mcp"],
+  "documentationUrl": "https://app.aybiza.com/api/v1/docs",
+  "supportUrl": "https://aybiza.com/contact",
+  "privacyPolicyUrl": "https://aybiza.com/privacy",
+  "termsOfServiceUrl": "https://aybiza.com/terms"
+}

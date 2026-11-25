@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aybiza": {
+      "type": "http",
+      "url": "https://app.aybiza.com/mcp"
+    }
+  }
+}
