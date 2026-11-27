@@ -1,0 +1,11 @@
+{
+  "name": "aybiza",
+  "version": "1.0.0",
+  "description": "Work in your AYBIZA workspace: contacts, deals, tasks, calls, agents and knowledge, within the permissions you allow.",
+  "contextFileName": "skills/aybiza/SKILL.md",
+  "mcpServers": {
+    "aybiza": {
+      "httpUrl": "https://app.aybiza.com/mcp"
+    }
+  }
+}

@@ -27,6 +27,15 @@ Claude Code then opens AYBIZA's sign-in page in your browser. Be signed in to `a
 that browser first. On that page you choose what Claude may do: everything you can do, or only the
 permissions you tick.
 
+**Gemini CLI, as an extension.** The extension brings the skill and the AYBIZA MCP server together:
+
+```
+gemini extensions install https://github.com/aybizaos/aybiza-skills
+```
+
+**Any other MCP client.** Add the server address `https://app.aybiza.com/mcp` (streamable HTTP) and
+sign in when the client asks; [`llms-install.md`](llms-install.md) has the settings block.
+
 **Any agent, the skill alone:**
 
 ```
@@ -38,7 +47,7 @@ Or copy `skills/aybiza/` into your agent's skills folder.
 ## What this repository holds
 
 Plain text only: the skill's instructions, the plugin's description, and the address of the AYBIZA
-MCP server (`.mcp.json`, and `server.json` for the MCP Registry). No code runs on install, and no key
+MCP server (`.mcp.json`, `gemini-extension.json`, and `server.json` for the MCP Registry). No code runs on install, and no key
 or secret is stored here. You sign in, or you create your own key in your AYBIZA workspace and keep
 it in your own client.
 
