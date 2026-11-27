@@ -9,10 +9,18 @@ client, how to work with your AYBIZA workspace.
 
 ## Install
 
-**Claude Code, as a plugin.** The plugin brings the skill and the AYBIZA MCP server together:
+**Claude Code, as a plugin.** The plugin brings the skill and the AYBIZA MCP server together. In
+Claude Code:
 
 ```
-/plugin install aybiza --marketplace aybizaos/aybiza-skills
+/plugin marketplace add aybizaos/aybiza-skills
+/plugin install aybiza@aybiza
+```
+
+Or in a terminal:
+
+```
+claude plugin install aybiza --marketplace aybizaos/aybiza-skills
 ```
 
 Claude Code then opens AYBIZA's sign-in page in your browser. Be signed in to `app.aybiza.com` in
