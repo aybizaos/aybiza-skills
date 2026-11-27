@@ -23,9 +23,8 @@ Or in a terminal:
 claude plugin install aybiza --marketplace aybizaos/aybiza-skills
 ```
 
-Claude Code then opens AYBIZA's sign-in page in your browser. Be signed in to `app.aybiza.com` in
-that browser first. On that page you choose what Claude may do: everything you can do, or only the
-permissions you tick.
+Then run `/mcp` in a Claude Code session, choose aybiza, and sign in in the browser. Be signed in
+to `app.aybiza.com` in that browser first. On AYBIZA's sign-in page you choose what Claude may do: everything you can do, or only the permissions you tick.
 
 **Gemini CLI, as an extension.** The extension brings the skill and the AYBIZA MCP server together:
 
