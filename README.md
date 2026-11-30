@@ -43,6 +43,65 @@ npx skills add aybizaos/aybiza-skills --skill aybiza
 
 Or copy `skills/aybiza/` into your agent's skills folder.
 
+## Connect Claude, ChatGPT or Codex directly
+
+Each client connects to your AYBIZA workspace over MCP at one address:
+
+```
+https://app.aybiza.com/mcp
+```
+
+The client signs in to AYBIZA as you. Be signed in to `app.aybiza.com` in the browser you will use.
+AYBIZA then opens a page that asks what the client may do: everything you can do, or only the
+permissions you tick. A client never does more than you can do yourself.
+
+**Use a business plan.** Connect from Claude Team or Enterprise, or ChatGPT Business, Enterprise or
+Edu. On those plans an admin decides which connectors exist and which actions ask first. Your AI
+vendor handles what the client reads under your own agreement with that vendor.
+
+**Keep health and card data out.** Do not use the connection for patient health information or
+payment card numbers.
+
+**Claude, on the web and the desktop app**
+
+1. An owner adds AYBIZA once for the organization. Go to **Organization settings** >
+   **Connectors** > **Add** > **Custom** > **Web**. Name it AYBIZA, enter the address, press
+   **Continue**, then **Add**.
+2. Each member connects it. Go to **Customize** > **Connectors**, find AYBIZA, press **Connect**,
+   and approve on the AYBIZA page.
+3. An owner can set each AYBIZA tool to **Always allow**, **Needs approval** or **Blocked** in the
+   connector's settings.
+
+**ChatGPT**
+
+1. An admin or owner adds AYBIZA. Go to **Plugins**, press the plus button, then **Add custom MCP
+   server**. Name it AYBIZA, enter the address, choose OAuth sign-in, confirm, and press **Create
+   as a plugin**.
+2. Each member signs in to AYBIZA the first time ChatGPT uses it.
+
+**Codex**
+
+```
+codex mcp add aybiza --url https://app.aybiza.com/mcp
+codex mcp login aybiza
+```
+
+**What you can ask.** For example:
+
+- `Show my open deals and who owns each one.`
+- `Show my open tasks and who each one is for.`
+- `Add a note to Dana Reyes: she wants a quote by Friday. Then create a task for me to send it.`
+
+A list, a record, a call or a chart comes back as the same card your workspace shows. Email
+addresses and phone numbers are placeholders unless an owner or admin gives one connection the full
+ones on the sign-in page. Plans, upgrades and payments stay in your workspace.
+
+**Change or remove a connection.** Ask AY in your workspace to list your connected applications.
+Open one to take away a permission, or to disconnect it.
+
+**Help and privacy.** Write to support@aybiza.com. The privacy policy is at
+<https://aybiza.com/privacy>.
+
 ## What this repository holds
 
 Plain text only: the skill's instructions, the plugin's description, and the address of the AYBIZA
