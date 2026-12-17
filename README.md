@@ -32,7 +32,7 @@ to `app.aybiza.com` in that browser first. On AYBIZA's sign-in page you choose w
 gemini extensions install https://github.com/aybizaos/aybiza-skills
 ```
 
-**Any other MCP client.** Add the server address `https://app.aybiza.com/mcp` (streamable HTTP) and
+**Any other MCP client.** Add the server address `https://app.aybiza.com/mcp/connector` (streamable HTTP) and
 sign in when the client asks; [`llms-install.md`](llms-install.md) has the settings block.
 
 **Any agent, the skill alone:**
@@ -48,8 +48,12 @@ Or copy `skills/aybiza/` into your agent's skills folder.
 Each client connects to your AYBIZA workspace over MCP at one address:
 
 ```
-https://app.aybiza.com/mcp
+https://app.aybiza.com/mcp/connector
 ```
+
+That address offers the everyday tools: contacts, deals, notes, tasks, projects, calls, website chats,
+tickets, knowledge, agents, the calendar and reports. `https://app.aybiza.com/mcp` offers every tool you
+can use, settings and administration included, for a client that handles a long tool list.
 
 The client signs in to AYBIZA as you. Be signed in to `app.aybiza.com` in the browser you will use.
 AYBIZA then opens a page that asks what the client may do: everything you can do, or only the
@@ -82,7 +86,7 @@ payment card numbers.
 **Codex**
 
 ```
-codex mcp add aybiza --url https://app.aybiza.com/mcp
+codex mcp add aybiza --url https://app.aybiza.com/mcp/connector
 codex mcp login aybiza
 ```
 

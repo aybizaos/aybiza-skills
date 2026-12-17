@@ -12,7 +12,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://app.aybiza.com/mcp"
+      "url": "https://app.aybiza.com/mcp/connector"
     }
   ]
 }

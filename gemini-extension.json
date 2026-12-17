@@ -5,7 +5,7 @@
   "contextFileName": "skills/aybiza/SKILL.md",
   "mcpServers": {
     "aybiza": {
-      "httpUrl": "https://app.aybiza.com/mcp"
+      "httpUrl": "https://app.aybiza.com/mcp/connector"
     }
   }
 }

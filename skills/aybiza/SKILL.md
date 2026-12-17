@@ -22,10 +22,11 @@ There are two ways. Ask the user which one their client supports.
 **1. Sign in with OAuth (no key).** Give the client this address:
 
 ```
-https://app.aybiza.com/mcp
+https://app.aybiza.com/mcp/connector
 ```
 
-The client opens a page in the browser and the user approves it. Tell the user to be signed in to
+It offers the everyday tools; `https://app.aybiza.com/mcp` offers every tool, settings and administration
+included, for a client that handles a long tool list. The client opens a page in the browser and the user approves it. Tell the user to be signed in to
 `app.aybiza.com` in that browser first.
 
 **2. An AI-tool key.** The user creates the key, never you. Tell them:

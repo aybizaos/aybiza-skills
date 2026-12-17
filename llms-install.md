@@ -9,7 +9,7 @@ Add the server to your client's MCP settings:
   "mcpServers": {
     "aybiza": {
       "type": "streamableHttp",
-      "url": "https://app.aybiza.com/mcp"
+      "url": "https://app.aybiza.com/mcp/connector"
     }
   }
 }
