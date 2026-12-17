@@ -69,14 +69,14 @@ payment card numbers.
    **Continue**, then **Add**.
 2. Each member connects it. Go to **Customize** > **Connectors**, find AYBIZA, press **Connect**,
    and approve on the AYBIZA page.
-3. An owner can set each AYBIZA tool to **Always allow**, **Needs approval** or **Blocked** in the
-   connector's settings.
+3. An owner can set each AYBIZA tool to **Always allow**, **Always ask** or **Blocked** on the
+   connector's **Tools** tab.
 
 **ChatGPT**
 
 1. An admin or owner adds AYBIZA. Go to **Plugins**, press the plus button, then **Add custom MCP
-   server**. Name it AYBIZA, enter the address, choose OAuth sign-in, confirm, and press **Create
-   as a plugin**.
+   server**. Name it AYBIZA, enter the address, set up its sign-in, tick **I understand and want
+   to continue**, and press **Create as a plugin**.
 2. Each member signs in to AYBIZA the first time ChatGPT uses it.
 
 **Codex**
