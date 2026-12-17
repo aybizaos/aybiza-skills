@@ -3,8 +3,17 @@
   "name": "com.aybiza/aybiza",
   "title": "AYBIZA",
   "description": "Work in your AYBIZA workspace: contacts, deals, tasks, calls, agents and knowledge.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://aybiza.com",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/aybizaos/aybiza-skills/main/.claude-plugin/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "800x800"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/aybizaos/aybiza-skills",
     "source": "github"
